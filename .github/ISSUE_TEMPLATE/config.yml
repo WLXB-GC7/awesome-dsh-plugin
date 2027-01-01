@@ -8,11 +8,11 @@ contact_links:
       market UI belongs there, not here. / 安装卡住、一键安装组件失败、找不到
       pnpm、深色模式显示异常、市场内搜索——凡是在市场界面里看到的问题都提到那边。
   - name: 🐋 DeepSeek Harness — the harness itself / DSH 本体
-    url: https://github.com/deepseek-ai/deepseek-harness/issues
+    url: https://github.com/deepseek-ai/deepseek-harness/discussions
     about: >-
       dsh won't start, profiles, allowBuilds approvals, the Web UI's own
       behaviour, plugin API questions. / dsh 起不来、profile、allowBuilds 授权、
-      Web UI 自身行为、插件 API 问题。
+      Web UI 自身行为、插件 API 问题。上游 harness 仓只开 Discussions（Issues 已关闭），所以这里直接链到 Discussions。
   - name: 🧩 A specific plugin is broken / 某个插件坏了
     url: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin#plugins
     about: >-
